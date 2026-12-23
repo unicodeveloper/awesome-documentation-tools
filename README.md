@@ -29,6 +29,7 @@
   * [Couscous.io](http://couscous.io/)
   * [api blueprint](https://apiblueprint.org)
   * [Xquik](https://docs.xquik.com)
+  * [MySpec](https://myspec.dev?utm_source=github&utm_medium=pr&utm_campaign=github-unicodeveloper-awesome-documentation-tools) - Collaborative specification and architecture documentation workspace for engineering teams and coding agents
 
 ## Tools
   * [Yamlinc](https://github.com/javanile/yamlinc)
