@@ -32,6 +32,7 @@
 
 ## Tools
   * [Yamlinc](https://github.com/javanile/yamlinc)
+  * [SnapApp](https://snapapp.im/docs-screenshots) - Local-first screenshot annotation, irreversible PII redaction, numbered step callouts, and help-center presets (Intercom, Zendesk, ReadMe, Notion, GitHub Docs) for Mac, Windows, VS Code, and the browser.
 
 ## JavaScript
   * [Whiteboard - NodeJS Port of Slate](https://github.com/mpociot/whiteboard)
